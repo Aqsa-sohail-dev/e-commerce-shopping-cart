@@ -3,6 +3,10 @@
 
 A simple and interactive E-Commerce Shopping Cart built using HTML, CSS, and JavaScript.
 
+## Live Demo
+
+[View Live Website](https://aqsa-sohail-dev.github.io/e-commerce-shopping-cart/)
+
 ## About the Project
 
 This project is a front-end shopping cart application where users can browse products, search for items, filter products by category, and manage their shopping cart.
