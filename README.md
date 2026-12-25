@@ -37,7 +37,7 @@ e-commerce-shopping-cart/
 ├── index.html
 ├── cart.html
 ├── style.css
-├── java.js
+├── script.js
 ├── cart.js
 └── README.md
 ```
